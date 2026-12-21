@@ -413,8 +413,8 @@ footer .sym{margin-top:10px;font-style:italic;font-family:var(--serif)}
     if(!mail.checkValidity()||!mail.value){m.className='msg err';m.textContent='Vérifie ton e-mail.';mail.focus();return}
     if(!ok.checked){m.className='msg err';m.textContent='Coche la case pour confirmer.';ok.focus();return}
     b.disabled=true;m.textContent='Envoi…';
-    fetch('https://vkeukygccffzekenfseh.supabase.co/rest/v1/rpc/join_waitlist',{method:'POST',
-      headers:{'Content-Type':'application/json',apikey:'sb_publishable_CP4UrpyAnWj1RvdfxwOiPw_5Rp4QI6C'},
+    fetch('https://rfkqoawshlsuppyztshd.supabase.co/rest/v1/rpc/join_waitlist',{method:'POST',
+      headers:{'Content-Type':'application/json','Content-Profile':'oracoeur',apikey:'sb_publishable_f55JObBGs4DVJOPya_ZfzA_gYKPYgcv'},
       body:JSON.stringify({p_email:mail.value,p_city:f.querySelector('#wl-ville').value,p_source:src.slice(0,40)})})
     .then(function(r){if(!r.ok)throw 0;f.reset();m.textContent='C\u2019est noté\u00a0! Rendez-vous le 14 février 💌'})
     .catch(function(){m.className='msg err';m.textContent='Oups, réessaie dans un instant.'})
